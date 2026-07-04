@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: shytalk-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: LIVEKIT_URL
+        value: wss://mymediaserver77-9odvi2kr.livekit.cloud
+      - key: LIVEKIT_API_KEY
+        value: APIdUgEBt8sERjL
+      - key: LIVEKIT_API_SECRET
+        value: W26BlViCZ1C9KfRh1Unt9Au3ELRkPdtAjlFOeC4JKja
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
